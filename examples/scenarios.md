@@ -3,12 +3,12 @@ id: EX-SCENARIOS
 title: Representative evaluation scenarios
 type: reference
 status: active
-updated: 2026-11-08
+updated: 2026-11-29
 ---
 
 # Representative evaluation scenarios
 
-Each scenario states the material available (which determines the method), the device contexts, the primary task, and the knowledge an evaluator should retrieve. They exercise the skill end to end and double as regression tests for retrieval.
+Each scenario states the material available (which determines the method), the device contexts, the primary task, and the knowledge an evaluator should retrieve. They exercise the [review procedure](../evaluation/review-procedure.md) end to end and double as regression tests for retrieval.
 
 ## EX-01 Mobile sign-up form (screenshots)
 

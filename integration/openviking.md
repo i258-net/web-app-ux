@@ -4,7 +4,7 @@ title: OpenViking integration — ingestion, refresh, retrieval, staleness
 type: reference
 topics: [openviking, retrieval, ingestion, integration, git-watch]
 status: active
-updated: 2026-11-08
+updated: 2026-11-29
 ---
 
 # OpenViking integration
@@ -81,7 +81,7 @@ With a Git Watch: **nothing to do** beyond merging to the watched branch. The ne
 
 - One resource URI per repository. Do not also ingest a local folder copy.
 - Deprecated patterns stay in Git with `status: deprecated` so retrieval returns the pointer, not a dangling result.
-- No UX guidance is stored as OpenViking memories; the skill never writes memories.
+- No UX guidance is stored as OpenViking memories; a review never writes memories.
 
 ## 7. Retrieval validation
 
