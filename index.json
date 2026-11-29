@@ -11,6 +11,17 @@
   "topics": []
  },
  {
+  "id": "ADR-002",
+  "title": "The review procedure lives in this repository",
+  "type": "decision",
+  "status": "accepted",
+  "path": "governance/decisions/ADR-002-review-procedure-in-repository.md",
+  "scope": "",
+  "platforms": [],
+  "inputs": [],
+  "topics": []
+ },
+ {
   "id": "EX-01-REVIEW",
   "title": "Sample review \u2014 EX-01 Mobile sign-up form (screenshots)",
   "type": "example-review",
@@ -2123,6 +2134,23 @@
    "delight",
    "brand",
    "animation"
+  ]
+ },
+ {
+  "id": "EVAL-PROCEDURE",
+  "title": "Review procedure \u2014 running a review or consulting the guidance",
+  "type": "process",
+  "status": "active",
+  "path": "evaluation/review-procedure.md",
+  "scope": "",
+  "platforms": [],
+  "inputs": [],
+  "topics": [
+   "review",
+   "procedure",
+   "evaluation",
+   "consulting",
+   "agents"
   ]
  },
  {

@@ -15,7 +15,7 @@ Knowledge is organized around **problems, behaviors, and patterns**, not around 
 | [`principles/`](principles/README.md) | Fifteen cross-platform UX principles: the outcomes we want, independent of any component or layout | `P-xx` |
 | [`patterns/`](patterns/README.md) | The pattern library, grouped by scope: `shared/`, `mobile/`, `desktop/`, `responsive/`, `pwa/` | `PAT-SH-xxx`, `PAT-MO-xxx`, `PAT-DT-xxx`, `PAT-RS-xxx`, `PAT-PW-xxx` |
 | [`rubric/`](rubric/README.md) | Evaluation dimensions, behaviorally anchored scoring, device-specific results, and objective quality gates | `D-xx`, `QG-xxx` |
-| [`evaluation/`](evaluation/README.md) | How to run a review: methods and what each can verify, the standard review output format, checklists | — |
+| [`evaluation/`](evaluation/README.md) | How to run a review: the procedure, methods and what each can verify, the standard review output format, checklists | — |
 | [`sources/`](sources/README.md) | Source register: one file per publisher with evidence classification, cited pages, access dates, and known limitations | `SRC-xxx` |
 | [`examples/`](examples/README.md) | Representative evaluation scenarios and worked sample reviews | `EX-xx` |
 | [`governance/`](governance/README.md) | Research intake, source verification, pattern lifecycle, conflict resolution, deprecation, decision records | `ADR-xxx` |
@@ -41,7 +41,7 @@ Details, including how conflicts between sources are resolved, are in [`sources/
 
 ## Using this with an agent
 
-The companion skill **`web-app-ux-review`** (installed separately, outside this repository) is the procedural interface: it identifies the product and device scope, retrieves only the relevant principles, patterns, rubric criteria, and quality gates, inspects the artifact or application, and produces a source-grounded review. It reads this repository either through OpenViking (preferred, progressive disclosure) or directly from the Git checkout. See [`integration/openviking.md`](integration/openviking.md) and [`evaluation/retrieval-guide.md`](evaluation/retrieval-guide.md).
+The procedural interface is [`evaluation/review-procedure.md`](evaluation/review-procedure.md): it identifies the product and device scope, retrieves only the relevant principles, patterns, rubric criteria, and quality gates, inspects the artifact or application, and produces a source-grounded review. Point an agent at that file. It can read this repository from a Git checkout, from GitHub file by file, or through OpenViking; see [`evaluation/retrieval-guide.md`](evaluation/retrieval-guide.md) and [`integration/openviking.md`](integration/openviking.md). A harness-specific skill, where one is wanted, needs only a description and a link to the procedure ([ADR-002](governance/decisions/ADR-002-review-procedure-in-repository.md)).
 
 Retrieval is designed to be progressive: identify the design problem → read one pattern or principle → follow its evidence links → check its exceptions and related patterns. An agent should never need to load the whole repository.
 
